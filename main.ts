@@ -38,6 +38,14 @@ const caps: DossierCaps = {
   game_max_bytes: 50331648,
   game_path_max_bytes: 1000,
 };
+// Woven Circuit — Patchwork Grand Prix: this entry's own hand-in. The game under game/ is an
+// original storybook racer we built for this bounty: twelve hand-drawn fabric cars with real
+// stat differences, seven named rival drivers, three laps of the stitched Ribbon Loop, a boost
+// meter fed by near misses, drafts and overtakes, and a commentator feed that narrates the race.
+const ENTRY_TITLE = 'Woven Circuit — Patchwork Grand Prix';
+const ENTRY_LINEUP = '12 selectable cars, 7 rival drivers, 3 laps of the Ribbon Loop';
+console.log(`main.ts: handing in ${ENTRY_TITLE} (${ENTRY_LINEUP}) to ${out}`);
+
 try {
   writeFileSync(
     join(out, 'dossier.json'),
